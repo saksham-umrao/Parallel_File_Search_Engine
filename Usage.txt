@@ -1,0 +1,9 @@
+Compilation:
+	gcc -pthread psearch.c -o psearch
+
+Usage: 
+	./psearch <pattern> <directory>
+	
+	Example: ./psearch report /home/user
+
+	Arguments: ./psearch <pattern> <directory> -t <num_threads>
